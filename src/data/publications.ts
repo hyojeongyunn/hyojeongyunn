@@ -1,5 +1,12 @@
 export default [
     {
+        title: "From Search Knobs to Workload Depth: Workload-Calibrated ANNS Evaluation for Cross-Modal Retrieval",
+        authors: ["H Yun", "H Kim†", "W Han†"],
+        venue: "Proceedings of the VLDB Endowment (PVLDB), 2027",
+        tag: "VLDB 2027",
+        links: [],
+    },
+    {
         title: "CANOPY: Adaptive-Granularity Evidence Compression for Multimodal RAG",
         authors: ["H Yun*", "J Kim*", "W Han†"],
         venue: "arXiv preprint arXiv:2610.00923",
