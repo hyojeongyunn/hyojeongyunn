@@ -1,5 +1,9 @@
 export default [
     {
+        date: "2026.12",
+        content: "Our paper **CANOPY** was accepted to ICLR 2027.",
+    },
+    {
         date: "2026.10",
         content: "Our paper **CANOPY**, on adaptive-granularity evidence compression for multimodal RAG, is now on [arXiv](https://arxiv.org/abs/2610.00923).",
     },
