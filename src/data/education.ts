@@ -1,6 +1,6 @@
 export default [
     {
-        title: "M.S., Graduate School of Artificial Intelligence (GSAI)",
+        title: "M.S. in Artificial Intelligence",
         school: "Pohang University of Science and Technology (POSTECH)",
         date: "2024.09 – 2027.02 (Expected)",
         note: "GPA 4.18 / 4.3",
