@@ -3,7 +3,7 @@ export default [
         title: "Team Lead",
         org: "Team Nutcrackers",
         date: "2026.04 – 2026.11",
-        description: "Led [Darami](https://github.com/Team-Nutcrackers/darami), an AI agent for public-service procedures; finalist in Korea's AI Champion Competition (USD 4,000).",
+        description: "Led [Darami](https://github.com/Team-Nutcrackers/darami), an AI agent for public-service procedures; finalist in the AI Champion Competition by Korea's Ministry of Science and ICT (USD 4,000).",
     },
     {
         title: "Graduate Researcher",
