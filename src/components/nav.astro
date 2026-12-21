@@ -1,13 +1,14 @@
 ---
-import { url } from '@/lib/site'
+import { newTab, url } from '@/lib/site'
 
 const onBlog = Astro.url.pathname.startsWith(url('blog'))
 const links = [
-    ...['News', 'Publications', 'Experience', 'Education'].map((label) => {
+    ...['Publications', 'Experience', 'Education'].map((label) => {
         const id = label.toLowerCase()
-        return { label, id, href: onBlog ? url(`#${id}`) : `#${id}`, current: false }
+        return { label, id, href: onBlog ? url(`#${id}`) : `#${id}`, current: false, external: false }
     }),
-    { label: 'Blog', id: undefined, href: url('blog/'), current: onBlog },
+    { label: 'Blog', id: undefined, href: url('blog/'), current: onBlog, external: false },
+    { label: 'CV', id: undefined, href: url('hjyun_resume.pdf'), current: false, external: true },
 ]
 ---
 
@@ -30,6 +31,7 @@ const links = [
                         href={link.href}
                         data-section={link.id}
                         aria-current={link.current ? 'page' : undefined}
+                        {...(link.external ? newTab : {})}
                         class="whitespace-nowrap underline decoration-transparent decoration-[1.5px] underline-offset-[6px] transition-colors hover:text-neutral-500 [&[aria-current]]:decoration-current"
                     >
                         {link.label}
