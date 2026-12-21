@@ -2,13 +2,13 @@
 import { newTab, url } from '@/lib/site'
 
 const onBlog = Astro.url.pathname.startsWith(url('blog'))
-const links = [
+const links: { label: string; id?: string; href: string; current: boolean; external?: boolean; event?: string }[] = [
     ...['Publications', 'Experience', 'Education'].map((label) => {
         const id = label.toLowerCase()
-        return { label, id, href: onBlog ? url(`#${id}`) : `#${id}`, current: false, external: false }
+        return { label, id, href: onBlog ? url(`#${id}`) : `#${id}`, current: false }
     }),
-    { label: 'Blog', id: undefined, href: url('blog/'), current: onBlog, external: false },
-    { label: 'CV', id: undefined, href: url('hjyun_resume.pdf'), current: false, external: true },
+    { label: 'Blog', href: url('blog/'), current: onBlog },
+    { label: 'CV', href: url('hjyun_resume.pdf'), current: false, external: true, event: 'cv-pdf' },
 ]
 ---
 
@@ -32,6 +32,8 @@ const links = [
                         data-section={link.id}
                         aria-current={link.current ? 'page' : undefined}
                         {...(link.external ? newTab : {})}
+                        data-goatcounter-click={link.event}
+                        data-goatcounter-title={link.event ? 'CV PDF' : undefined}
                         class="whitespace-nowrap underline decoration-transparent decoration-[1.5px] underline-offset-[6px] transition-colors hover:text-neutral-500 [&[aria-current]]:decoration-current"
                     >
                         {link.label}
