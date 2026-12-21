@@ -4,7 +4,9 @@ export default [
         authors: ["H Yun", "H Kim†", "W Han†"],
         venue: "Proceedings of the VLDB Endowment (PVLDB), 2027",
         tag: "VLDB 2027",
-        links: [],
+        links: [
+            { label: "arXiv", url: "https://arxiv.org/abs/2612.30078" },
+        ],
     },
     {
         title: "CANOPY: Adaptive-Granularity Evidence Compression for Multimodal RAG",
