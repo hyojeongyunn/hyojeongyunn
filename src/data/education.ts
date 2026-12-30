@@ -3,7 +3,7 @@ export default [
         title: "M.S. in Artificial Intelligence",
         school: "Pohang University of Science and Technology (POSTECH)",
         date: "2024.09 – 2027.02 (Expected)",
-        note: "GPA 4.18 / 4.3",
+        note: "GPA 4.2 / 4.3",
     },
     {
         title: "B.S. in Computer Science and Engineering",
